@@ -7,6 +7,8 @@
   <meta name="description" content="地元の人がおすすめする沖縄本島のスポットを地図から見つけるOKINAMAP">
   <title>OKINAMAP</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.7.1/dist/maplibre-gl.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -62,10 +64,11 @@
     <section id="searchResults" class="search-results" hidden aria-live="polite"></section>
     <button id="listOpen" class="list-button" type="button">☰ 一覧</button>
     <section id="spotSheet" class="spot-sheet" aria-live="polite" aria-hidden="true">
+      <div id="sheetHandle" class="sheet-handle" role="button" tabindex="0" aria-label="詳細シートを拡大・縮小"><span></span></div>
       <button id="sheetClose" class="sheet-close" type="button" aria-label="詳細を閉じる">×</button>
       <div id="photoCarousel" class="photo-carousel"></div>
       <div id="groupSwitcher" class="group-switcher" hidden><button id="groupPrev" type="button" aria-label="前のスポット">‹</button><span id="groupPosition">1 / 1</span><button id="groupNext" type="button" aria-label="次のスポット">›</button></div>
-      <div class="spot-content"><span id="spotCategory" class="category-label"></span><span id="spotArea" class="area-label"></span><h1 id="spotName"></h1><p id="spotDescription" class="spot-description"></p><div id="spotTags" class="spot-tags"></div><div id="spotGuide" class="spot-guide"></div><div id="spotNotesWrap" class="notes-wrap" hidden><h2>備考</h2><p id="spotNotes"></p></div><p id="spotVerified" class="spot-verified"></p><div class="spot-actions"><a id="googleMapsLink" class="maps-button" target="_blank" rel="noopener noreferrer">Googleマップで見る</a><a id="directionsLink" class="sub-button" target="_blank" rel="noopener noreferrer">経路案内</a><button id="shareSpot" class="sub-button" type="button">共有</button></div></div>
+      <div class="spot-content"><span id="spotCategory" class="category-label"></span><span id="spotArea" class="area-label"></span><h1 id="spotName"></h1><p id="spotDescription" class="spot-description"></p><div id="spotTags" class="spot-tags"></div><div id="spotGuide" class="spot-guide"></div><div id="spotNotesWrap" class="notes-wrap" hidden><h2>備考</h2><p id="spotNotes"></p></div><div id="nearbyWrap" class="nearby-wrap" hidden><h2>近くのスポット</h2><div id="nearbyList" class="nearby-list"></div></div><p id="spotVerified" class="spot-verified"></p><div class="spot-actions"><a id="googleMapsLink" class="maps-button" target="_blank" rel="noopener noreferrer">Googleマップで見る</a><a id="directionsLink" class="sub-button" target="_blank" rel="noopener noreferrer">経路案内</a><button id="shareSpot" class="sub-button" type="button">共有</button></div></div>
     </section>
     <div id="filterModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="filterTitle" hidden>
       <div class="filter-panel">
