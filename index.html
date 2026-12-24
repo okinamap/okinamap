@@ -53,15 +53,19 @@
     <div id="map" aria-label="金武町周辺のおすすめスポット地図"></div>
     <header class="map-header">
       <button id="locateButton" class="round-button logo-button" type="button" aria-label="現在地を表示"><img src="assets/logo-symbol.svg" alt=""></button>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="spotSearch" type="search" inputmode="search" autocomplete="off" placeholder="スポット・食べたいものを検索" aria-label="スポットを検索"><button id="searchClear" type="button" aria-label="検索を消す" hidden>×</button></label>
       <button id="filterOpen" class="round-button filter-button" type="button" aria-label="絞り込みメニューを開く" aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span id="filterBadge" class="filter-badge" hidden></span>
       </button>
     </header>
+    <nav id="areaChips" class="area-chips" aria-label="エリアで絞り込む"></nav>
+    <section id="searchResults" class="search-results" hidden aria-live="polite"></section>
+    <button id="listOpen" class="list-button" type="button">☰ 一覧</button>
     <section id="spotSheet" class="spot-sheet" aria-live="polite" aria-hidden="true">
       <button id="sheetClose" class="sheet-close" type="button" aria-label="詳細を閉じる">×</button>
       <div id="photoCarousel" class="photo-carousel"></div>
       <div id="groupSwitcher" class="group-switcher" hidden><button id="groupPrev" type="button" aria-label="前のスポット">‹</button><span id="groupPosition">1 / 1</span><button id="groupNext" type="button" aria-label="次のスポット">›</button></div>
-      <div class="spot-content"><span id="spotCategory" class="category-label"></span><h1 id="spotName"></h1><p id="spotDescription" class="spot-description"></p><div id="spotNotesWrap" class="notes-wrap" hidden><h2>備考</h2><p id="spotNotes"></p></div><a id="googleMapsLink" class="maps-button" target="_blank" rel="noopener noreferrer">Googleマップで見る</a></div>
+      <div class="spot-content"><span id="spotCategory" class="category-label"></span><span id="spotArea" class="area-label"></span><h1 id="spotName"></h1><p id="spotDescription" class="spot-description"></p><div id="spotTags" class="spot-tags"></div><div id="spotGuide" class="spot-guide"></div><div id="spotNotesWrap" class="notes-wrap" hidden><h2>備考</h2><p id="spotNotes"></p></div><p id="spotVerified" class="spot-verified"></p><div class="spot-actions"><a id="googleMapsLink" class="maps-button" target="_blank" rel="noopener noreferrer">Googleマップで見る</a><a id="directionsLink" class="sub-button" target="_blank" rel="noopener noreferrer">経路案内</a><button id="shareSpot" class="sub-button" type="button">共有</button></div></div>
     </section>
     <div id="filterModal" class="filter-modal" role="dialog" aria-modal="true" aria-labelledby="filterTitle" hidden>
       <div class="filter-panel">
@@ -76,6 +80,11 @@
         </div>
       </div>
     </div>
+    <section id="listSheet" class="list-sheet" hidden aria-label="スポット一覧">
+      <header class="list-header"><div><p class="eyebrow">OKINAMAP</p><h1 id="listTitle">スポット一覧</h1></div><button id="listClose" class="plain-close" type="button" aria-label="一覧を閉じる">×</button></header>
+      <div class="list-tools"><button id="sortRecommended" type="button" aria-pressed="true">おすすめ順</button><button id="sortNearby" type="button" aria-pressed="false">現在地から近い順</button></div>
+      <div id="spotList" class="spot-list"></div>
+    </section>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <div id="setupMessage" class="setup-message" hidden><strong>地図の設定が必要です</strong><span><code>config.js</code> にMapTiler APIキーを入力してください。</span></div>
   </main>
