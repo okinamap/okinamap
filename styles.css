@@ -108,3 +108,46 @@ body.onboarding-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .onboarding-track { transition: none; }
 }
+
+/* Smartphone-first discovery UI */
+.map-header{gap:8px;align-items:center}
+.search-box{pointer-events:auto;flex:1;min-width:0;height:48px;display:flex;align-items:center;gap:6px;padding:0 8px 0 14px;background:#fff;border:2px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink)}
+.search-box>span{font-size:24px;line-height:1}
+.search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:15px}
+.search-box button{width:32px;height:32px;border:0;border-radius:50%;background:#eee;font-size:20px;cursor:pointer}
+.area-chips{position:absolute;z-index:4;top:calc(max(12px,env(safe-area-inset-top)) + 58px);left:12px;display:flex;gap:7px;max-width:calc(100% - 24px);overflow-x:auto;padding:2px 3px 5px;scrollbar-width:none}
+.area-chips::-webkit-scrollbar{display:none}
+.area-chips button{flex:0 0 auto;padding:8px 13px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:800;box-shadow:2px 2px 0 #000;cursor:pointer}
+.area-chips button[aria-pressed="true"]{background:#000;color:#fff}
+.cluster-marker{appearance:none;position:absolute;left:0;bottom:0;width:48px;height:48px;transform:translate(-50%,50%);border:2px solid #000;border-radius:50%;background:#000;color:#fff;font-size:17px;font-weight:900;box-shadow:3px 3px 0 rgba(0,0,0,.35);cursor:pointer}
+.list-button{position:absolute;z-index:4;left:12px;bottom:calc(18px + var(--safe-bottom));padding:12px 16px;border:2px solid #000;border-radius:999px;background:#fff;font-weight:900;box-shadow:3px 3px 0 #000;cursor:pointer}
+.search-results{position:absolute;z-index:6;top:calc(max(12px,env(safe-area-inset-top)) + 108px);left:12px;right:12px;max-height:min(62vh,560px);overflow-y:auto;padding:10px;background:#fff;border:2px solid #000;box-shadow:4px 4px 0 #000}
+.search-results>p{margin:2px 4px 10px;font-weight:800}
+.spot-card{width:100%;display:flex;gap:12px;align-items:stretch;padding:9px;border:0;border-top:1px solid var(--line);background:#fff;text-align:left;cursor:pointer}
+.spot-card img{width:92px;height:76px;flex:0 0 92px;object-fit:cover;border:1.5px solid #000}
+.spot-card-body{min-width:0;display:flex;flex-direction:column;gap:3px}
+.spot-card-body small{color:#555;font-weight:700}
+.spot-card-body strong{font-size:16px;line-height:1.3}
+.spot-card-body>span{font-size:13px;line-height:1.45;color:#333;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.spot-card-body .spot-distance{color:#000;font-weight:800}
+.empty-result{padding:24px 8px;text-align:center;color:#555}
+.list-sheet{position:fixed;inset:0;z-index:9;background:#fff;display:flex;flex-direction:column}
+.list-sheet[hidden]{display:none}
+.list-header{display:flex;justify-content:space-between;align-items:flex-start;padding:max(20px,env(safe-area-inset-top)) 20px 12px;border-bottom:2px solid #000}
+.list-header h1{font-size:24px;margin:0}
+.list-tools{display:flex;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.list-tools button{padding:9px 12px;border:1.5px solid #000;border-radius:999px;background:#fff;font-weight:800;cursor:pointer}
+.list-tools button[aria-pressed="true"]{background:#000;color:#fff}
+.spot-list{flex:1;overflow-y:auto;padding:4px 12px calc(18px + var(--safe-bottom))}
+.area-label{display:inline-block;margin-left:6px;color:#555;font-size:13px;font-weight:700}
+.spot-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.spot-tags span{padding:4px 8px;border:1px solid #bbb;border-radius:999px;font-size:12px;font-weight:700}
+.spot-guide{display:grid;gap:10px;margin-top:13px}
+.spot-guide h2{font-size:13px;margin:0 0 3px}
+.spot-guide p{font-size:14px;line-height:1.6;margin:0}
+.spot-verified{margin:12px 0 0;color:#777;font-size:12px}
+.spot-actions{display:grid;grid-template-columns:1fr auto auto;gap:8px;margin-top:14px}
+.spot-actions .maps-button{margin-top:0}
+.sub-button{display:grid;place-items:center;padding:12px 13px;border:2px solid #000;background:#fff;color:#000;text-decoration:none;font:inherit;font-weight:800;cursor:pointer}
+@media(max-width:430px){.spot-actions{grid-template-columns:1fr 1fr}.spot-actions .maps-button{grid-column:1/-1}.search-box input{font-size:14px}.spot-card img{width:82px;flex-basis:82px}}
+@media(min-width:700px){.search-results{left:76px;right:auto;width:430px}.list-sheet{left:auto;width:460px;border-left:2px solid #000}}
