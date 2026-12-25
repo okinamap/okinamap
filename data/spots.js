@@ -1300,6 +1300,873 @@ window.OKINAMAP_SPOTS=[
     ],
     "routeTip": "昼食と買い物をここで済ませてから、土花土花方面へ北上する流れがおすすめです。",
     "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-other-001",
+    "name": "道の駅 許田",
+    "category": "その他",
+    "tags": [
+      "オーシャンビュー",
+      "スイーツ",
+      "お土産",
+      "駐車場あり"
+    ],
+    "description": "沖縄自動車道の終点・許田IC近く、国道58号沿いにある北部ドライブの休憩拠点。地元野菜や特産品、おっぱジェラートや天ぷらなど軽食もそろい、海を眺めてひと息つけます。",
+    "notes": "営業は8:30〜19:00目安で店舗ごとに異なります。無料駐車場は海側・山側にありますが休日昼前後は混みやすいです。美ら海水族館など北部施設の割引チケット販売もあります。",
+    "coordinates": [
+      127.96925,
+      26.55206
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E8%A8%B1%E7%94%B0%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/other-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/other-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "北部ドライブの休憩に",
+      "お土産をまとめ買いしたい人",
+      "子ども連れ"
+    ],
+    "routeTip": "許田ICを降りてまず休憩と買い物。おっぱジェラートを食べてから名護市街や美ら海方面へ進むと、帰りの買い忘れも防げます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-restaurant-001",
+    "name": "ひがし食堂",
+    "category": "飲食店",
+    "tags": [
+      "沖縄そば",
+      "スイーツ",
+      "現金のみ",
+      "駐車場あり"
+    ],
+    "description": "名護市街の住宅地にある、50年以上愛される老舗食堂。沖縄そばや定食に加え、ふわふわ氷のミルクぜんざいが名物で、暑い日の昼ごはんと涼を一度に楽しめる一軒です。",
+    "notes": "営業は11:00〜18:00目安（情報源により18:30まで）、正月など休みがあります。駐車場は店の左側に3台分ほどで、支払いは現金のみと案内されています。混雑時は一人一品以上の注文をお願いされる場合があります。",
+    "coordinates": [
+      127.98866801,
+      26.58881059
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%81%8C%E3%81%97%E9%A3%9F%E5%A0%82%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/restaurant-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/restaurant-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "老舗食堂が好きな人",
+      "ミルクぜんざいを食べたい人",
+      "地元っぽい昼ごはんを探す人"
+    ],
+    "routeTip": "名護市街で沖縄そばの昼食を取り、食後にミルクぜんざい。その後は21世紀の森公園や名護湾沿いを散歩する流れが自然です。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-restaurant-002",
+    "name": "前田食堂 名護店",
+    "category": "飲食店",
+    "tags": [
+      "沖縄そば",
+      "現金のみ",
+      "駐車場あり"
+    ],
+    "description": "大宜味村の名店の名護店で、山盛りのもやしと牛肉、黒胡椒が効いた牛肉そばが看板。麺が見えないほどのボリュームで、がっつり食べたい日の昼ごはんに向いています。",
+    "notes": "営業は11:00〜15:00、火曜休みが目安です。駐車場はあります。カード・電子マネー・QR決済は不可と案内されているため現金の用意を。量が多いので少食の人は小サイズの有無を確認すると安心です。",
+    "coordinates": [
+      127.97613618,
+      26.60069882
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%89%8D%E7%94%B0%E9%A3%9F%E5%A0%82%20%E5%90%8D%E8%AD%B7%E5%BA%97%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/restaurant-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/restaurant-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "がっつり食べたい人",
+      "牛肉そばが気になる人",
+      "胡椒の効いた味が好きな人"
+    ],
+    "routeTip": "開店直後を狙って牛肉そばで昼食。食後は名護市街のカフェやひがし食堂のぜんざいへ回すと、名護グルメを一日で味わえます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-cafe-001",
+    "name": "農家の台所 楽家",
+    "category": "カフェ",
+    "tags": [
+      "スイーツ",
+      "現金のみ",
+      "駐車場あり",
+      "予約おすすめ"
+    ],
+    "description": "名護市屋部の住宅街にある一軒家カフェで、そば粉のガレットとクレープが中心。地元野菜を使った彩り豊かな一皿を、犬と一緒に店内で楽しめるのもうれしい点です。",
+    "notes": "ランチは12:00〜15:00目安、水曜休みです。夜の営業は情報源で分かれるため、遅い時間は電話で確認してください。駐車場は4台ほど、支払いは現金のみと案内されています。席数が限られるので予約が安心です。",
+    "coordinates": [
+      127.95115863,
+      26.60195489
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%BE%B2%E5%AE%B6%E3%81%AE%E5%8F%B0%E6%89%80%20%E6%A5%BD%E5%AE%B6%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "ガレットが好きな人",
+      "犬と一緒にカフェしたい人",
+      "静かな住宅街の店が好きな人"
+    ],
+    "routeTip": "名護市街から少し足を延ばしてガレットランチ。食後は屋我地島や古宇利島方面へドライブすると、北部西海岸をゆっくり回れます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-cafe-002",
+    "name": "FIFI PARLOR",
+    "category": "カフェ",
+    "tags": [
+      "オーシャンビュー",
+      "スイーツ",
+      "駐車場あり",
+      "キャッシュレス"
+    ],
+    "description": "羽地内海に面した壁のないウッドデッキの海辺カフェ。海に向かうブランコ席が名物で、ツナメルトやチュロス、ジュースを潮風の中で味わえる開放感抜群の一軒です。",
+    "notes": "営業は10:00〜17:00目安、不定休で荒天時は休むことがあるため、行く前に公式Instagramの確認がおすすめです。場所は屋我地島ではなく名護市呉我の羽地内海沿い。無料駐車場があり、カードは不可ですが電子マネー・QR決済は可と案内されています。",
+    "coordinates": [
+      127.99269908,
+      26.64569332
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=FIFI%20PARLOR%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/cafe-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/cafe-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "海を見ながら休憩したい人",
+      "ブランコ席で写真を撮りたい人",
+      "古宇利島ドライブの途中"
+    ],
+    "routeTip": "古宇利島や屋我地島へ向かう途中に立ち寄り、ブランコ席で海を眺めて休憩。晴れた日の午前が特に気持ちいいです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nago-beach-001",
+    "name": "幸喜ビーチ",
+    "category": "ビーチ",
+    "tags": [
+      "オーシャンビュー",
+      "穴場",
+      "駐車場あり",
+      "シャワーあり"
+    ],
+    "description": "国道58号沿い、幸喜公園に面した約1km続く天然の白砂ビーチ。リゾートビーチのような設備はない分、静かで開放的で、地元の人がゆったり過ごす雰囲気があります。",
+    "notes": "無料駐車場と有料シャワー・トイレがありますが、駐車場の開門時間は情報源で分かれるため現地案内を確認してください。クラゲ防止ネットや監視員はないと案内されているため、遊泳は海況を見て慎重に。",
+    "coordinates": [
+      127.94816707,
+      26.53900659
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B9%B8%E5%96%9C%E3%83%93%E3%83%BC%E3%83%81%20%E5%90%8D%E8%AD%B7%E5%B8%82",
+    "photos": [
+      {
+        "src": "assets/spots/nago/beach-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nago/beach-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "名護市",
+    "bestFor": [
+      "静かな天然ビーチが好きな人",
+      "人が少ない海を探す人",
+      "夕日を見たい人"
+    ],
+    "routeTip": "道の駅許田で買い物や休憩をしてから幸喜ビーチへ。夕方は名護湾に沈む夕日を眺めるだけの立ち寄りもおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "motobu-restaurant-001",
+    "name": "きしもと食堂 本店",
+    "category": "飲食店",
+    "tags": [
+      "沖縄そば",
+      "現金のみ",
+      "駐車場あり",
+      "子ども連れ"
+    ],
+    "description": "1905年創業と伝わる本部町の老舗で、木灰を使った手打ち麺の沖縄そばが名物。メニューはそばとじゅーしーを中心に絞られ、昔ながらの食堂の雰囲気で味わえます。",
+    "notes": "営業は11:00〜17:00（L.O.16:45）、売り切れ次第終了、水曜定休。現金のみ。駐車場は近隣3か所で、店前に案内地図があります。住所は本部町渡久地5。",
+    "coordinates": [
+      127.8958733,
+      26.6603372
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%8D%E3%81%97%E3%82%82%E3%81%A8%E9%A3%9F%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E6%9C%AC%E9%83%A8%E7%94%BA%E6%B8%A1%E4%B9%85%E5%9C%B05",
+    "photos": [
+      {
+        "src": "assets/spots/motobu/restaurant-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/motobu/restaurant-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "本部町",
+    "bestFor": [
+      "沖縄そばの名店を回りたい人",
+      "美ら海水族館の行き帰りの昼食",
+      "老舗の味が好きな人"
+    ],
+    "routeTip": "開店直後か昼のピークを外して早めの昼食にし、その後に瀬底島や美ら海水族館へ回ると売り切れを避けやすいです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "motobu-cafe-001",
+    "name": "ピザ喫茶 花人逢",
+    "category": "カフェ",
+    "tags": [
+      "オーシャンビュー",
+      "現金のみ",
+      "駐車場あり"
+    ],
+    "description": "本部町の丘の上に建つ古民家風のピザ喫茶で、伊江島や青い海を見渡しながら焼きたてのピザを楽しめます。景色とゆったりした時間そのものが目的になる一軒です。",
+    "notes": "営業は11:30〜19:00（L.O.18:30）、火・水曜定休。予約は受け付けておらず、支払いは現金のみ。駐車場は店の入口手前にありますが台数は多くありません。住所は本部町山里1153-2。",
+    "coordinates": [
+      127.9006833,
+      26.6685786
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%94%E3%82%B6%E5%96%AB%E8%8C%B6%20%E8%8A%B1%E4%BA%BA%E9%80%A2%20%E6%9C%AC%E9%83%A8%E7%94%BA%E5%B1%B1%E9%87%8C1153-2",
+    "photos": [
+      {
+        "src": "assets/spots/motobu/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/motobu/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "本部町",
+    "bestFor": [
+      "海を見ながらピザを食べたい人",
+      "美ら海水族館帰りの寄り道",
+      "のんびりした昼下がりを過ごしたい人"
+    ],
+    "routeTip": "美ら海水族館から車で約15分。休日の昼は待ち時間が出やすいので、開店直後か夕方寄りの時間帯が狙い目です。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "motobu-restaurant-002",
+    "name": "漁師食堂 大ばんぶる舞 本部店",
+    "category": "飲食店",
+    "tags": [
+      "駐車場あり",
+      "雨の日OK",
+      "子ども連れ"
+    ],
+    "description": "本部港近くの漁師食堂で、舟盛りの刺身や地元の海鮮を使った定食を豪快に楽しめる店。港町らしいボリューム感のある昼食を取りたいときに頼りになる一軒です。",
+    "notes": "営業は10:00〜16:00、不定休（情報源により開店11:00の表記もあり）。駐車場あり、カウンター席とオープンテラスがあります。住所は本部町谷茶29-73。",
+    "coordinates": [
+      127.890415,
+      26.6586928
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%BC%81%E5%B8%AB%E9%A3%9F%E5%A0%82%20%E5%A4%A7%E3%81%B0%E3%82%93%E3%81%B6%E3%82%8B%E8%88%9E%20%E6%9C%AC%E9%83%A8%E5%BA%97%20%E6%9C%AC%E9%83%A8%E7%94%BA%E8%B0%B7%E8%8C%B629-73",
+    "photos": [
+      {
+        "src": "assets/spots/motobu/restaurant-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/motobu/restaurant-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "本部町",
+    "bestFor": [
+      "海鮮をしっかり食べたい人",
+      "本部港周辺で昼食を探す人",
+      "家族で定食を囲みたい人"
+    ],
+    "routeTip": "瀬底島や美ら海水族館へ向かう途中の昼食に組み込みやすく、食後は本部町の町並みを少し歩くのもおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "motobu-beach-001",
+    "name": "瀬底ビーチ",
+    "category": "ビーチ",
+    "tags": [
+      "オーシャンビュー",
+      "子ども連れ",
+      "駐車場あり",
+      "シャワーあり"
+    ],
+    "description": "瀬底大橋を渡った瀬底島の西側に広がる、白砂が続く天然ビーチ。透明度の高い海と伊江島を望む景色が魅力で、設備も整っているため家族でも過ごしやすい浜です。",
+    "notes": "遊泳期間は例年3月中旬〜11月30日ごろで、期間外は海水浴場としての営業は休止します。駐車場は約300台・1日1,000円（10分以内無料、1時間以内500円）。温水シャワーは1回500円、更衣室は無料です。",
+    "coordinates": [
+      127.85625718,
+      26.64994675
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%80%AC%E5%BA%95%E3%83%93%E3%83%BC%E3%83%81%20%E6%9C%AC%E9%83%A8%E7%94%BA%E7%80%AC%E5%BA%955583-1",
+    "photos": [
+      {
+        "src": "assets/spots/motobu/beach-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/motobu/beach-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "本部町",
+    "bestFor": [
+      "きれいな白砂ビーチで泳ぎたい人",
+      "子ども連れで設備のある浜を探す人",
+      "夕日と海を眺めたい人"
+    ],
+    "routeTip": "美ら海水族館から車で約20分。午前中に泳いで、昼は本部町へ戻って沖縄そばや海鮮を食べる流れが組みやすいです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nakijin-cafe-001",
+    "name": "カフェ こくう",
+    "category": "カフェ",
+    "tags": [
+      "オーシャンビュー",
+      "駐車場あり",
+      "現金のみ",
+      "予約おすすめ"
+    ],
+    "description": "今帰仁村諸志の山の中にある古民家風カフェで、森と海の眺めを楽しみながら島野菜中心のランチを味わえます。静かな高台でゆっくり過ごしたい日に向く一軒です。",
+    "notes": "営業は火〜土曜11:30〜16:00（L.O.15:00）、日・月曜定休。現金のみ。駐車場は敷地内に30台以上あります。住所は今帰仁村諸志2031-138。",
+    "coordinates": [
+      127.9419328,
+      26.6802203
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E3%81%93%E3%81%8F%E3%81%86%20%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%E8%AB%B8%E5%BF%972031-138",
+    "photos": [
+      {
+        "src": "assets/spots/nakijin/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nakijin/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "今帰仁村",
+    "bestFor": [
+      "眺めのいい場所でランチしたい人",
+      "島野菜の料理が好きな人",
+      "静かなカフェで休憩したい人"
+    ],
+    "routeTip": "今帰仁城跡や古宇利島へ向かう途中の昼食に。山の中の道を通るので、時間に余裕を持って向かうのがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nakijin-cafe-002",
+    "name": "chura cafe",
+    "category": "カフェ",
+    "tags": [
+      "朝食",
+      "スイーツ",
+      "駐車場あり",
+      "穴場"
+    ],
+    "description": "今帰仁村今泊の海近くにあるレトロな雰囲気のカフェ。朝8時からのモーニングや昔懐かしいナポリタン、手作りドーナツが人気で、地元の日常に混ざるような時間が楽しめます。",
+    "notes": "営業は8:00〜16:00、水・木曜定休（モーニングは10:30まで）。駐車場あり。住所は今帰仁村今泊599-1。定休日は変更の場合があるため、訪問前に公式Instagramの確認がおすすめです。",
+    "coordinates": [
+      127.9250963,
+      26.70200551
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=chura%20cafe%20%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%E4%BB%8A%E6%B3%8A599-1",
+    "photos": [
+      {
+        "src": "assets/spots/nakijin/cafe-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nakijin/cafe-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "今帰仁村",
+    "bestFor": [
+      "朝ごはんを食べられる店を探す人",
+      "ドーナツや喫茶店メニューが好きな人",
+      "今帰仁城跡周辺を回る人"
+    ],
+    "routeTip": "今帰仁城跡から近く、朝食を取ってから城跡や古宇利島へ向かう朝のルートに組み込みやすいです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nakijin-restaurant-001",
+    "name": "沖縄そばカフェ ととと",
+    "category": "飲食店",
+    "tags": [
+      "沖縄そば",
+      "現金のみ",
+      "駐車場あり",
+      "子ども連れ"
+    ],
+    "description": "2025年に今帰仁村天底へ開店した沖縄そばカフェ。あっさり豚骨白湯そばと汁なしの琉球まぜそばが看板で、カフェのような空間で新しい形の沖縄そばを楽しめます。",
+    "notes": "営業は11:00〜スープがなくなり次第終了で、営業日は公式Instagramで案内されます（土・日曜中心）。現金のみ（食券）、予約不可。駐車場は7台。住所は今帰仁村天底1306-12。",
+    "coordinates": [
+      127.9799536,
+      26.66278799
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E3%81%9D%E3%81%B0%E3%82%AB%E3%83%95%E3%82%A7%20%E3%81%A8%E3%81%A8%E3%81%A8%20%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%E5%A4%A9%E5%BA%951306-12",
+    "photos": [
+      {
+        "src": "assets/spots/nakijin/restaurant-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nakijin/restaurant-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "今帰仁村",
+    "bestFor": [
+      "進化系の沖縄そばを食べたい人",
+      "古宇利島の行き帰りに昼食を探す人",
+      "子ども連れで入りやすい店を探す人"
+    ],
+    "routeTip": "古宇利大橋から車で約8分。出かける朝にInstagramで営業日を確認してから、古宇利島とセットで回るのがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nakijin-other-001",
+    "name": "橋の駅リカリカワルミ",
+    "category": "その他",
+    "tags": [
+      "オーシャンビュー",
+      "お土産",
+      "駐車場あり",
+      "ハンバーガー"
+    ],
+    "description": "ワルミ大橋のたもとにあるドライブインで、展望テラスや屋上からワルミ海峡と羽地内海、古宇利島方面を一望できます。売店やバーガーもあり、ドライブの休憩に便利です。",
+    "notes": "現在は「DRIVE IN リカリカワルミ」の名称で営業しています。店舗は10:00〜17:00、展望テラス・屋上は9:00〜18:00と案内されています。無料駐車場は約30台。住所は今帰仁村天底1124-5。",
+    "coordinates": [
+      127.9921792,
+      26.66904843
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=DRIVE%20IN%20%E3%83%AA%E3%82%AB%E3%83%AA%E3%82%AB%E3%83%AF%E3%83%AB%E3%83%9F%20%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%E5%A4%A9%E5%BA%951124-5",
+    "photos": [
+      {
+        "src": "assets/spots/nakijin/other-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nakijin/other-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "今帰仁村",
+    "bestFor": [
+      "橋と海峡の景色を眺めたい人",
+      "古宇利島へ向かう途中で休憩したい人",
+      "お土産と軽食をまとめて済ませたい人"
+    ],
+    "routeTip": "古宇利島へ渡る前に立ち寄って展望を楽しみ、帰り道にバーガーやお土産で締める流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "nakijin-beach-001",
+    "name": "トケイ浜",
+    "category": "ビーチ",
+    "tags": [
+      "オーシャンビュー",
+      "穴場",
+      "駐車場あり",
+      "シャワーあり"
+    ],
+    "description": "古宇利島の北側にある、開発の少ない静かな天然の浜。丸い穴の開いたポットホールの岩が点在し、ハートロックのあるティーヌ浜より落ち着いた海の景色を楽しめます。",
+    "notes": "公認海水浴場ではなく、監視員や防護ネットはありません。遊泳は自己責任で、岩場は鋭いためマリンシューズがおすすめです。入口近くに小さな無料駐車場（約10台）があり、シャワー・トイレは民間の有料設備を利用します。",
+    "coordinates": [
+      128.01881345,
+      26.71356106
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%82%B1%E3%82%A4%E6%B5%9C%20%E4%BB%8A%E5%B8%B0%E4%BB%81%E6%9D%91%E5%8F%A4%E5%AE%87%E5%88%A9",
+    "photos": [
+      {
+        "src": "assets/spots/nakijin/beach-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/nakijin/beach-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "今帰仁村",
+    "bestFor": [
+      "人の少ない静かな浜を探す人",
+      "ポットホールの岩を見たい人",
+      "古宇利島をゆっくり回りたい人"
+    ],
+    "routeTip": "ティーヌ浜（ハートロック）から車で約1分。午前中の早い時間なら駐車場にも入りやすく、静かな浜を楽しめます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "ogimi-restaurant-001",
+    "name": "笑味の店",
+    "category": "飲食店",
+    "tags": [
+      "予約おすすめ",
+      "現金のみ",
+      "駐車場あり",
+      "穴場"
+    ],
+    "description": "長寿の村・大宜味で、畑の島野菜を使った伝統料理を味わえる農家レストラン。15種類前後の小鉢が並ぶ長寿膳は、やんばるの食文化そのものを体験できる一膳です。",
+    "notes": "完全予約制で、前日の営業時間内までに電話予約が必要です。営業は月・金・土・日曜で火〜木曜は定休日、食事は11:30からが目安です。カード・電子マネーは使えません。駐車場があります。",
+    "coordinates": [
+      128.1235664,
+      26.7027686
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%AC%91%E5%91%B3%E3%81%AE%E5%BA%97%20%E5%A4%A7%E5%AE%9C%E5%91%B3%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/ogimi/restaurant-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/ogimi/restaurant-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "大宜味村",
+    "bestFor": [
+      "沖縄の伝統料理を味わいたい人",
+      "島野菜や長寿食に興味がある人",
+      "計画を立てて旅する人"
+    ],
+    "routeTip": "昼食を予約して大宜味村へ入り、食後はキザハコーヒーで休憩して国道58号を北上する流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "ogimi-cafe-001",
+    "name": "キザハコーヒー",
+    "category": "カフェ",
+    "tags": [
+      "穴場",
+      "テイクアウト",
+      "お土産",
+      "駐車場あり"
+    ],
+    "description": "大宜味村農村活性化センターにある、自家栽培・自家焙煎のコーヒー店。泡盛の香りをまとわせた泡盛焙煎コーヒーなど、ここでしか出会えない一杯が楽しめます。",
+    "notes": "営業は11:00〜17:00、火曜定休・木曜不定休が目安です。平日の営業は変動することがあるため、遠方から行く場合は事前確認が安心です。施設の駐車場が使えます。",
+    "coordinates": [
+      128.1082794,
+      26.6902269
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%82%B6%E3%83%8F%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20%E5%A4%A7%E5%AE%9C%E5%91%B3%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/ogimi/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/ogimi/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "大宜味村",
+    "bestFor": [
+      "コーヒー好き",
+      "変わった一杯を試したい人",
+      "やんばるドライブの休憩"
+    ],
+    "routeTip": "笑味の店で昼食を取った後の休憩に。近くの親川滝と合わせて、大宜味村をゆっくり回る回り方がおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "higashi-cafe-001",
+    "name": "カフェやまがめ",
+    "category": "カフェ",
+    "tags": [
+      "穴場",
+      "スイーツ",
+      "駐車場あり"
+    ],
+    "description": "やんばるの森の奥、川のせせらぎに包まれた手作りの小さな山カフェです。天然酵母パンやカレー、チーズケーキを、ジャングルのような緑の中でゆっくり味わえます。",
+    "notes": "東村高江86。営業は11:00〜16:00が目安ですが、定休日や時間は情報源で差があるため訪問前の確認がおすすめです。駐車場があります。電波が入りにくい場所です。",
+    "coordinates": [
+      128.2403975,
+      26.6681286
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%82%84%E3%81%BE%E3%81%8C%E3%82%81%20%E6%9D%B1%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/higashi/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/higashi/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "東村",
+    "bestFor": [
+      "森の中でゆっくりしたい人",
+      "隠れ家カフェが好きな人",
+      "日常から離れたい人"
+    ],
+    "routeTip": "道の駅サンライズひがしで買い物をしてから山あいの高江へ。帰りは東海岸を南下するドライブがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "higashi-other-001",
+    "name": "道の駅 サンライズひがし",
+    "category": "その他",
+    "tags": [
+      "お土産",
+      "駐車場あり",
+      "雨の日OK"
+    ],
+    "description": "パイナップルの村・東村の玄関口にある小さな道の駅です。旬の生パインや加工品、特産品が並び、東海岸ドライブの休憩と買い出しを一度に済ませられる拠点です。",
+    "notes": "特産品販売所は9:00〜18:00で無休が目安です。食堂の営業時間は情報が分かれているため、食事目当てなら事前確認が安心です。無料駐車場は44台ほどあります。",
+    "coordinates": [
+      128.1533564,
+      26.6309428
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E3%82%B5%E3%83%B3%E3%83%A9%E3%82%A4%E3%82%BA%E3%81%B2%E3%81%8C%E3%81%97%20%E6%9D%B1%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/higashi/other-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/higashi/other-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "東村",
+    "bestFor": [
+      "パイナップルを買いたい人",
+      "東海岸ドライブの休憩",
+      "お土産を探す人"
+    ],
+    "routeTip": "ここで休憩と買い物を済ませ、カフェやまがめへ向かうか、県道70号を北上して国頭村方面へ進む流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "kunigami-restaurant-001",
+    "name": "国頭港食堂",
+    "category": "飲食店",
+    "tags": [
+      "駐車場あり",
+      "オーシャンビュー",
+      "穴場"
+    ],
+    "description": "国頭浜漁港のそばで、地魚の刺身や海鮮定食を味わえる漁協直営の食堂。漁師のまかない飯をうたうだけあり、その日の水揚げ次第で内容が変わる楽しみがあります。",
+    "notes": "営業は火〜土曜11:30〜14:00と17:30〜20:00、日曜は昼のみ、月曜定休が目安です。水揚げ状況で変わることがあります。無料駐車場がありますが、漁港の作業スペースをふさがないよう注意してください。",
+    "coordinates": [
+      128.1585303,
+      26.7211892
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9B%BD%E9%A0%AD%E6%B8%AF%E9%A3%9F%E5%A0%82%20%E5%9B%BD%E9%A0%AD%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/kunigami/restaurant-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/kunigami/restaurant-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "国頭村",
+    "bestFor": [
+      "地魚を食べたい人",
+      "海鮮定食が好きな人",
+      "辺戸岬方面へ行く人"
+    ],
+    "routeTip": "道の駅ゆいゆい国頭と組み合わせて昼食を取り、桃原ビーチで海を眺めてから北上する流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "kunigami-other-001",
+    "name": "道の駅 ゆいゆい国頭",
+    "category": "その他",
+    "tags": [
+      "お土産",
+      "駐車場あり",
+      "雨の日OK",
+      "子ども連れ"
+    ],
+    "description": "沖縄最北端の道の駅で、国頭村の特産品や農産物、クニガミドーナツなどがそろう物産館が中心です。辺戸岬へ向かう国道58号ドライブの大きな休憩の拠点です。",
+    "notes": "施設は9:00〜18:00が目安で、売場や飲食店ごとに時間が異なります。無料駐車場が広くあります。イノブタ料理は現在提供する店がないという案内があるため、目当てなら事前確認を。",
+    "coordinates": [
+      128.1694733,
+      26.7318136
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%20%E3%82%86%E3%81%84%E3%82%86%E3%81%84%E5%9B%BD%E9%A0%AD",
+    "photos": [
+      {
+        "src": "assets/spots/kunigami/other-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/kunigami/other-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "国頭村",
+    "bestFor": [
+      "お土産をまとめて買いたい人",
+      "辺戸岬へ行く人",
+      "家族連れの休憩"
+    ],
+    "routeTip": "ここで休憩と買い物を済ませてから辺戸岬へ。帰りは国頭港食堂や桃原ビーチに寄る回り方がおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "kunigami-other-002",
+    "name": "辺戸岬",
+    "category": "その他",
+    "tags": [
+      "オーシャンビュー",
+      "駐車場あり",
+      "お土産"
+    ],
+    "description": "沖縄本島最北端の岬で、断崖の先に太平洋と東シナ海が広がります。観光案内所の展望テラスやカフェもあり、最北端まで来た達成感と絶景を味わえる特別な場所です。",
+    "notes": "観光案内所は10:00〜17:00、展望テラスは16:45まで、2階カフェは水曜定休が目安です。駐車場は80台ほどあります。岬は風が強い日が多いため、足元と防寒に注意してください。",
+    "coordinates": [
+      128.2631236,
+      26.8724558
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%BE%BA%E6%88%B8%E5%B2%AC%20%E5%9B%BD%E9%A0%AD%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/kunigami/other-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/kunigami/other-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "国頭村",
+    "bestFor": [
+      "最北端に行きたい人",
+      "絶景を見たい人",
+      "写真を撮りたい人"
+    ],
+    "routeTip": "道の駅ゆいゆい国頭で休憩してから北上し、岬を散策してカフェで休憩。帰りは東海岸側を南下する周回もできます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "kunigami-beach-001",
+    "name": "桃原ビーチ",
+    "category": "ビーチ",
+    "tags": [
+      "オーシャンビュー",
+      "穴場",
+      "シャワーあり",
+      "駐車場あり"
+    ],
+    "description": "桃原集落の西側に広がる、透明度の高い海と白砂が美しい天然の浜です。観光客が少なく静かで、桟橋から海を眺めたり、夕日を待ったりするのに向く静かな穴場です。",
+    "notes": "無料駐車場は6〜10台ほどと少なく、地面が未舗装の場所もあります。トイレと水シャワーがあります。監視員はいないため遊泳は海況を見て慎重に。サメ目撃で遊泳禁止になる時期もあります。",
+    "coordinates": [
+      128.163389,
+      26.742976
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%8E%9F%E3%83%93%E3%83%BC%E3%83%81%20%E5%9B%BD%E9%A0%AD%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/kunigami/beach-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/kunigami/beach-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "国頭村",
+    "bestFor": [
+      "静かな海が好きな人",
+      "夕日を眺めたい人",
+      "人が少ないビーチを探す人"
+    ],
+    "routeTip": "国頭港食堂で昼食を取った後に寄って海を眺め、道の駅ゆいゆい国頭で買い物して帰る流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
   }
 ];
 window.OKINAMAP_FILTERS={
