@@ -1188,27 +1188,6 @@ window.OKINAMAP_SPOTS=[
     "routeTip": "御菓子御殿でお土産を買った帰りに、隣の展望台で海を眺めてから北上する流れが自然です。",
     "verifiedAt": "2026-12-25"
   },
-  {
-    "id": "onna-other-003",
-    "name": "恩納村博物館",
-    "category": "その他",
-    "tags": [
-      "雨の日OK",
-      "子ども連れ",
-      "駐車場あり"
-    ],
-    "description": "仲泊にある村立の博物館で、恩納村の歴史や民俗を短時間で知れる場所。おんなの駅のすぐ近くにあり、雨の日や暑い日の逃げ場として、ドライブの合間に寄りやすい施設です。",
-    "notes": "開館時間や休館日は事前に確認してください。おんなの駅なかゆくい市場とは徒歩圏で、合わせて回ると効率がいいです。",
-    "coordinates": [
-      127.7933886,
-      26.4364524
-    ],
-    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%A9%E7%B4%8D%E6%9D%91%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E6%81%A9%E7%B4%8D%E6%9D%91",
-    "photos": [
-      {
-        "src": "assets/spots/onna/other-003-01.webp",
-        "position": "center"
-      },
       {
         "src": "assets/spots/onna/other-003-02.webp",
         "position": "center"
