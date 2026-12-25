@@ -287,6 +287,44 @@ window.OKINAMAP_SPOTS=[
     "verifiedAt": "2026-12-24"
   },
   {
+    "id": "ginoza-other-002",
+    "name": "仲間商店",
+    "category": "その他",
+    "tags": [
+      "弁当",
+      "テイクアウト",
+      "お土産",
+      "雨の日OK"
+    ],
+    "description": "1959年創業、「宜野座の総合スーパー」と呼ばれるマチヤグヮー。秘伝だれ付きの馬刺しタタキやチーイリチャー、鮮魚、惣菜、地元野菜までそろい、地元の食卓を支える一軒です。",
+    "notes": "営業は8時〜21時、年中無休が目安です（情報源により開店時刻の表記が異なります）。馬刺しタタキやチーイリチャーなどの惣菜は売り切れることもあるため、早めの時間が安心です。",
+    "coordinates": [
+      127.973748,
+      26.475931
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BB%B2%E9%96%93%E5%95%86%E5%BA%97%20%E5%AE%9C%E9%87%8E%E5%BA%A7%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/ginoza/other-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/ginoza/other-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "北部",
+    "municipality": "宜野座村",
+    "bestFor": [
+      "地元の味を買いたい人",
+      "ドライブ途中の買い出し",
+      "弁当や惣菜で済ませたい人"
+    ],
+    "routeTip": "道の駅ぎのざや漢那ビーチへ行く途中に寄って、馬刺しや惣菜を買う流れがおすすめです。夕食の買い出しにも使えます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
     "id": "kin-restaurant-001",
     "name": "¡Sabroso!",
     "category": "飲食店",
