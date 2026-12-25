@@ -651,43 +651,6 @@ window.OKINAMAP_SPOTS=[
     "verifiedAt": "2026-12-24"
   },
   {
-    "id": "kin-other-002",
-    "name": "金武タームパークゴルフ場",
-    "category": "その他",
-    "tags": [
-      "オーシャンビュー",
-      "体験",
-      "子ども連れ"
-    ],
-    "description": "海を望む芝生のコースで、桜コースとクバコースの計18ホールをゆったり回れるパークゴルフ場。初心者から経験者まで、東海岸の風を感じながら家族や友人と気軽に体を動かせます。",
-    "notes": "屋外施設のため、暑さ・日差し・雨への備えがあると安心です。通常利用時のクラブ・ボール貸し出し条件は事前確認がおすすめです。",
-    "coordinates": [
-      127.9429580572905,
-      26.448147634886304
-    ],
-    "googleMapsUrl": "https://maps.app.goo.gl/b1hq1sJjyPBnZZz57",
-    "photos": [
-      {
-        "src": "assets/spots/kin/other-002-01.webp",
-        "position": "center"
-      },
-      {
-        "src": "assets/spots/kin/other-002-02.webp",
-        "position": "center"
-      }
-    ],
-    "groupId": null,
-    "area": "北部",
-    "municipality": "金武町",
-    "bestFor": [
-      "家族や友人同士",
-      "軽く体を動かしたい人",
-      "パークゴルフ初心者"
-    ],
-    "routeTip": "KINサンライズビーチの前後に立ち寄り、運動後は金武町中心部のタコライス店へ移動すると半日コースになります。",
-    "verifiedAt": "2026-12-24"
-  },
-  {
     "id": "kin-restaurant-006",
     "name": "Blue Entrance Kitchen EastTerrace店",
     "category": "飲食店",
@@ -966,6 +929,376 @@ window.OKINAMAP_SPOTS=[
     ],
     "routeTip": "パーラー K’s Pitやタバタ石川店の後にデザートとして立ち寄ると、石川エリアをまとめて回れます。",
     "verifiedAt": "2026-12-24"
+  },
+  {
+    "id": "onna-other-006",
+    "name": "キーペンケアル",
+    "category": "その他",
+    "tags": [
+      "穴場",
+      "テイクアウト",
+      "予約おすすめ"
+    ],
+    "description": "真栄田の古民家の縁側で売る、ドイツ式ライ麦パンの専門店。県内では珍しい本格的なライ麦パンが数種類だけ並び、知る人ぞ知る隠れ家として地元のパン好きに愛されています。",
+    "notes": "営業は12時から18時ごろ、日曜・月曜休みが目安です。パンの数が少ないため、確実に買いたい場合は事前の予約や電話確認がおすすめです。駐車スペースは限られます。",
+    "coordinates": [
+      127.7558783,
+      26.4301165
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%BC%E3%83%9A%E3%83%B3%E3%82%B1%E3%82%A2%E3%83%AB%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-006-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-006-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "パン好き",
+      "隠れた名店を探す人",
+      "ドライブ途中の買い物"
+    ],
+    "routeTip": "真栄田岬やビーチ51の帰りに寄って、翌朝の朝食用に買うのがおすすめ。売り切れ次第終了なので午前中から昼過ぎの訪問が安心です。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-cafe-001",
+    "name": "ハワイアンパンケーキハウス パニラニ",
+    "category": "カフェ",
+    "tags": [
+      "朝食",
+      "パンケーキ",
+      "駐車場あり",
+      "子ども連れ"
+    ],
+    "description": "朝7時から開く、瀬良垣のパンケーキ専門店。注文を受けてから一枚ずつ焼くふわふわのパンケーキは、海へ行く前の朝ごはんやドライブ途中の休憩にちょうどいい一軒です。",
+    "notes": "営業は7:00〜17:00で年中無休が目安です。焼き上がりまで10〜15分ほどかかり、朝は混みやすいです。駐車場は国道を挟んだ向かい側にあります。",
+    "coordinates": [
+      127.872248,
+      26.508998
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%91%E3%83%8B%E3%83%A9%E3%83%8B%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/cafe-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/cafe-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "朝ごはんを食べたい人",
+      "海の前に寄りたい人",
+      "甘いものが好きな人"
+    ],
+    "routeTip": "朝食にパニラニへ寄り、近くの御菓子御殿やナカユクイ展望台と合わせて瀬良垣エリアを回る流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-cafe-002",
+    "name": "土花土花",
+    "category": "カフェ",
+    "tags": [
+      "オーシャンビュー",
+      "穴場",
+      "駐車場あり"
+    ],
+    "description": "前兼久の高台から海を見下ろす、やちむんのギャラリーを兼ねたカフェ。器も料理も手作りで、観光地の喧騒から離れて1時間ゆっくり過ごしたい時に向く静かな場所です。",
+    "notes": "高台にあるため車での訪問が基本で、駐車場があります。営業時間や定休日は変わることがあるので、訪問前に確認すると安心です。",
+    "coordinates": [
+      127.8071079,
+      26.4458491
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%9C%9F%E8%8A%B1%E5%9C%9F%E8%8A%B1%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/cafe-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/cafe-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "海を見ながらゆっくりしたい人",
+      "やちむん好き",
+      "静かなカフェを探す人"
+    ],
+    "routeTip": "おんなの駅や恩納村博物館から北上する途中の休憩に。夕方前は海の色がきれいで、帰り道の締めにも向きます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-beach-001",
+    "name": "アポガマ",
+    "category": "ビーチ",
+    "tags": [
+      "穴場",
+      "オーシャンビュー"
+    ],
+    "description": "万座毛の近くにある、アダンの木のトンネルを抜けた先に広がる静かな海岸。観光客の多い万座毛と違い人が少なく、短時間でも沖縄らしい自然の海を眺められる穴場です。",
+    "notes": "整備された海水浴場ではないため、シャワーや監視員はありません。岩場は滑りやすいので足元に注意し、海況が悪い日は近づかないでください。",
+    "coordinates": [
+      127.8418393,
+      26.4992254
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%9D%E3%82%AC%E3%83%9E%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/beach-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/beach-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "静かな海を眺めたい人",
+      "短時間の絶景がほしい人",
+      "写真を撮りたい人"
+    ],
+    "routeTip": "万座毛方面へ行く途中に15分だけ寄るのがおすすめ。近くの谷茶前の浜公園と合わせて西海岸の夕景も楽しめます。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-beach-002",
+    "name": "ビーチ51（ザネー浜）",
+    "category": "ビーチ",
+    "tags": [
+      "穴場",
+      "オーシャンビュー"
+    ],
+    "description": "真栄田岬のすぐそばにある小さな浜で、岩の窓越しに青い海を眺められる景観が魅力。青の洞窟の混雑とは対照的に静かで、短時間の立ち寄りでも満足感の高い場所です。",
+    "notes": "専用駐車場はないため、真栄田岬の駐車場を利用して歩きます。足場の悪い場所もあるので、歩きやすい靴がおすすめです。遊泳設備はありません。",
+    "coordinates": [
+      127.7677146,
+      26.4412232
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%93%E3%83%BC%E3%83%8151%EF%BC%88%E3%82%B6%E3%83%8D%E3%83%BC%E6%B5%9C%EF%BC%89%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/beach-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/beach-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "絶景を短時間で見たい人",
+      "写真を撮りたい人",
+      "真栄田岬のついでに寄りたい人"
+    ],
+    "routeTip": "キーペンケアルでパンを買ってから真栄田岬へ向かい、帰りにザネー浜で海を眺める流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-other-001",
+    "name": "谷茶前の浜公園",
+    "category": "その他",
+    "tags": [
+      "穴場",
+      "オーシャンビュー",
+      "駐車場あり"
+    ],
+    "description": "沖縄民謡「谷茶前節」の舞台となった浜の公園で、石碑ではその場で民謡を聞けます。遊具のない小さな公園ですが、地元の人の散歩や夕涼みの場所として静かに愛されています。",
+    "notes": "国道58号沿いにあり、駐車スペースは7台ほどです。トイレや売店は期待せず、短時間の休憩と海眺めに使うのが向いています。",
+    "coordinates": [
+      127.8253432,
+      26.4672972
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E8%B0%B7%E8%8C%B6%E5%89%8D%E3%81%AE%E6%B5%9C%E5%85%AC%E5%9C%92%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-001-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-001-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "夕日を眺めたい人",
+      "ドライブの休憩がほしい人",
+      "地元の雰囲気を感じたい人"
+    ],
+    "routeTip": "アポガマから南下する途中に寄って、石碑で谷茶前節を聞きながら海を眺める15分の休憩がおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-other-002",
+    "name": "ナカユクイ展望台",
+    "category": "その他",
+    "tags": [
+      "穴場",
+      "オーシャンビュー",
+      "駐車場あり"
+    ],
+    "description": "御菓子御殿恩納店の隣にある、名前の通り「ひと休み」のための小さな展望台。高台から瀬良垣の海岸線と東シナ海を見渡せ、存在感の薄さがかえって静かで心地いい場所です。",
+    "notes": "敷地内は一方通行で、入り口から出口まで車で抜ける形です。滞在は5分から15分ほどが目安で、夕日の時間帯が特におすすめです。",
+    "coordinates": [
+      127.879354,
+      26.505258
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8A%E3%82%AB%E3%83%A6%E3%82%AF%E3%82%A4%E5%B1%95%E6%9C%9B%E5%8F%B0%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-002-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-002-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "夕日を眺めたい人",
+      "短時間の休憩がほしい人",
+      "静かな展望スポットを探す人"
+    ],
+    "routeTip": "御菓子御殿でお土産を買った帰りに、隣の展望台で海を眺めてから北上する流れが自然です。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-other-003",
+    "name": "恩納村博物館",
+    "category": "その他",
+    "tags": [
+      "雨の日OK",
+      "子ども連れ",
+      "駐車場あり"
+    ],
+    "description": "仲泊にある村立の博物館で、恩納村の歴史や民俗を短時間で知れる場所。おんなの駅のすぐ近くにあり、雨の日や暑い日の逃げ場として、ドライブの合間に寄りやすい施設です。",
+    "notes": "開館時間や休館日は事前に確認してください。おんなの駅なかゆくい市場とは徒歩圏で、合わせて回ると効率がいいです。",
+    "coordinates": [
+      127.7933886,
+      26.4364524
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%81%A9%E7%B4%8D%E6%9D%91%E5%8D%9A%E7%89%A9%E9%A4%A8%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-003-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-003-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "雨の日の行き先がほしい人",
+      "地元の歴史を知りたい人",
+      "子ども連れ"
+    ],
+    "routeTip": "おんなの駅で食事と買い物をした後、博物館で涼みながら村の歴史を見る1時間コースがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-other-004",
+    "name": "御菓子御殿 恩納店",
+    "category": "その他",
+    "tags": [
+      "お土産",
+      "雨の日OK",
+      "子ども連れ",
+      "駐車場あり"
+    ],
+    "description": "紅いもタルトで知られる御菓子御殿の大型店で、ガラス越しに工場を見学でき、海の見える展望レストランもあります。お土産・トイレ・休憩のニーズを一度に満たせる定番の立ち寄り先です。",
+    "notes": "営業は9時から18時が目安で、駐車場は80台ほどあります。隣のナカユクイ展望台や裏手のダイヤモンドビーチ方面と合わせて回れます。",
+    "coordinates": [
+      127.878608,
+      26.506473
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E8%8F%93%E5%AD%90%E5%BE%A1%E6%AE%BF%20%E6%81%A9%E7%B4%8D%E5%BA%97%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-004-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-004-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "お土産をまとめて買いたい人",
+      "雨の日の休憩先がほしい人",
+      "子ども連れ"
+    ],
+    "routeTip": "北上ドライブの休憩拠点として寄り、帰りに隣のナカユクイ展望台で夕日を見る流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
+  },
+  {
+    "id": "onna-other-005",
+    "name": "おんなの駅 なかゆくい市場",
+    "category": "その他",
+    "tags": [
+      "お土産",
+      "子ども連れ",
+      "駐車場あり"
+    ],
+    "description": "仲泊の国道58号沿いにある地元の直売所で、島野菜や南国フルーツ、惣菜やかき氷まで揃います。観光客だけでなく地元の人の買い物場所でもあり、恩納村ドライブの休憩拠点です。",
+    "notes": "駐車場は広めですが、昼時や週末は混み合います。近くの恩納村博物館と合わせて回ると、食事・買い物・休憩が一度に済みます。",
+    "coordinates": [
+      127.7946381,
+      26.436348
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%8A%E3%82%93%E3%81%AA%E3%81%AE%E9%A7%85%20%E3%81%AA%E3%81%8B%E3%82%86%E3%81%8F%E3%81%84%E5%B8%82%E5%A0%B4%20%E6%81%A9%E7%B4%8D%E6%9D%91",
+    "photos": [
+      {
+        "src": "assets/spots/onna/other-005-01.webp",
+        "position": "center"
+      },
+      {
+        "src": "assets/spots/onna/other-005-02.webp",
+        "position": "center"
+      }
+    ],
+    "groupId": null,
+    "area": "中部",
+    "municipality": "恩納村",
+    "bestFor": [
+      "地元の食材を買いたい人",
+      "ドライブの休憩拠点がほしい人",
+      "子ども連れ"
+    ],
+    "routeTip": "昼食と買い物をここで済ませ、恩納村博物館を回ってから土花土花方面へ北上する流れがおすすめです。",
+    "verifiedAt": "2026-12-25"
   }
 ];
 window.OKINAMAP_FILTERS={
