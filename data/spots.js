@@ -1188,22 +1188,6 @@ window.OKINAMAP_SPOTS=[
     "routeTip": "御菓子御殿でお土産を買った帰りに、隣の展望台で海を眺めてから北上する流れが自然です。",
     "verifiedAt": "2026-12-25"
   },
-      {
-        "src": "assets/spots/onna/other-003-02.webp",
-        "position": "center"
-      }
-    ],
-    "groupId": null,
-    "area": "中部",
-    "municipality": "恩納村",
-    "bestFor": [
-      "雨の日の行き先がほしい人",
-      "地元の歴史を知りたい人",
-      "子ども連れ"
-    ],
-    "routeTip": "おんなの駅で食事と買い物をした後、博物館で涼みながら村の歴史を見る1時間コースがおすすめです。",
-    "verifiedAt": "2026-12-25"
-  },
   {
     "id": "onna-other-004",
     "name": "御菓子御殿 恩納店",
